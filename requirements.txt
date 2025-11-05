@@ -1,0 +1,8 @@
+PyQt5==5.15.9
+Pillow>=9.0.0
+google-auth
+openpyxl
+Flask>=2.3
+mysql-connector-python>=8.0
+requests>=2.31.0
+boto3>=1.28.0
